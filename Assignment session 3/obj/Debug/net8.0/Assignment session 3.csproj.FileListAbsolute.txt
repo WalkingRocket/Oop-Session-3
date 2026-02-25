@@ -1,0 +1,14 @@
+C:\Users\user\OneDrive\Desktop\ERD\C# Assignment\Oop\Session 3\Assignment session 3\Assignment session 3\bin\Debug\net8.0\Assignment session 3.exe
+C:\Users\user\OneDrive\Desktop\ERD\C# Assignment\Oop\Session 3\Assignment session 3\Assignment session 3\bin\Debug\net8.0\Assignment session 3.deps.json
+C:\Users\user\OneDrive\Desktop\ERD\C# Assignment\Oop\Session 3\Assignment session 3\Assignment session 3\bin\Debug\net8.0\Assignment session 3.runtimeconfig.json
+C:\Users\user\OneDrive\Desktop\ERD\C# Assignment\Oop\Session 3\Assignment session 3\Assignment session 3\bin\Debug\net8.0\Assignment session 3.dll
+C:\Users\user\OneDrive\Desktop\ERD\C# Assignment\Oop\Session 3\Assignment session 3\Assignment session 3\bin\Debug\net8.0\Assignment session 3.pdb
+C:\Users\user\OneDrive\Desktop\ERD\C# Assignment\Oop\Session 3\Assignment session 3\Assignment session 3\obj\Debug\net8.0\Assignment session 3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\OneDrive\Desktop\ERD\C# Assignment\Oop\Session 3\Assignment session 3\Assignment session 3\obj\Debug\net8.0\Assignment session 3.AssemblyInfoInputs.cache
+C:\Users\user\OneDrive\Desktop\ERD\C# Assignment\Oop\Session 3\Assignment session 3\Assignment session 3\obj\Debug\net8.0\Assignment session 3.AssemblyInfo.cs
+C:\Users\user\OneDrive\Desktop\ERD\C# Assignment\Oop\Session 3\Assignment session 3\Assignment session 3\obj\Debug\net8.0\Assignment session 3.csproj.CoreCompileInputs.cache
+C:\Users\user\OneDrive\Desktop\ERD\C# Assignment\Oop\Session 3\Assignment session 3\Assignment session 3\obj\Debug\net8.0\Assignment session 3.dll
+C:\Users\user\OneDrive\Desktop\ERD\C# Assignment\Oop\Session 3\Assignment session 3\Assignment session 3\obj\Debug\net8.0\refint\Assignment session 3.dll
+C:\Users\user\OneDrive\Desktop\ERD\C# Assignment\Oop\Session 3\Assignment session 3\Assignment session 3\obj\Debug\net8.0\Assignment session 3.pdb
+C:\Users\user\OneDrive\Desktop\ERD\C# Assignment\Oop\Session 3\Assignment session 3\Assignment session 3\obj\Debug\net8.0\Assignment session 3.genruntimeconfig.cache
+C:\Users\user\OneDrive\Desktop\ERD\C# Assignment\Oop\Session 3\Assignment session 3\Assignment session 3\obj\Debug\net8.0\ref\Assignment session 3.dll
